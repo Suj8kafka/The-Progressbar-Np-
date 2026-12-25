@@ -8,7 +8,7 @@
     "name": "Hamro Patro",
     "url": "https://www.hamropatro.com/en/calendar"
   },
-  "checkedAt": "2026-12-20T21:54:37.590Z",
+  "checkedAt": "2026-12-25T23:11:38.416Z",
   "checkedYears": [
     2082,
     2083,
